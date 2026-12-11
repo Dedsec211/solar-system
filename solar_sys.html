@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width-device, initial-scale=1.0">
+        <link rel="stylesheet" href="C:\Users\Admin\Desktop\Работа\style.css">
+        <title>Сонячна система</title>
+    </head>
+    <body>
+        <main class="solar-system">
+            <div class="solar-system-content">
+
+            </div>
+        </main>
+        <div class="transition-in"></div>
+
+        <script>
+            const panel = document.querySelector('.transition-in');
+
+            setTimeout(() => {
+                panel.style.transition = 'left 0.7s ease, opacity 0.7s ease';
+                panel.style.left = '-100%';
+                panel.style.opacity = '0';
+            }, 50);
+        </script>
+    </body>
+</html>
